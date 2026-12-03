@@ -1,8 +1,6 @@
-# Hucha
+# Holgura
 
-Enlace: https://julianpereztorre-byte.github.io/HUCHA/
-
-Hucha es una app para apuntar gastos en tres toques y ver en qué se va el dinero. No necesita cuentas ni contraseñas, no tiene anuncios y no usa ningún servidor. Todo se guarda solo en el móvil de cada persona y funciona sin conexión.
+**Llega a fin de mes con aire.** Holgura es una app para apuntar gastos en un toque, ver venir los recibos y ahorrar para lo que importa. No necesita cuentas ni contraseñas, no tiene anuncios y no usa ningún servidor. Todo se guarda solo en el móvil de cada persona y funciona sin conexión.
 
 ## Cómo se usa
 1. Abre el enlace en **Safari** en el iPhone (o en Chrome en Android).
@@ -29,6 +27,7 @@ También funciona en cualquier alojamiento de archivos estáticos (Netlify, Clou
 
 ## Licencias de terceros
 - Lector de texto: [Tesseract.js](https://github.com/naptha/tesseract.js) (Apache-2.0), con datos de idioma español de Tesseract.
-- Tipografía: [Geist](https://github.com/vercel/geist-font) (SIL Open Font License).
+- Tipografías: [Bricolage Grotesque](https://github.com/ateliertriay/bricolage) e [Instrument Sans](https://github.com/Instrument/instrument-sans) (SIL Open Font License).
+- Identidad: manual de marca de Holgura (colores yema, tinta y papel).
 
 Las licencias están en las carpetas `tess/` y `fonts/`.

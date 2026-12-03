@@ -1,20 +1,47 @@
 {
-  "name": "Hucha",
-  "short_name": "Hucha",
-  "description": "Apunta tus gastos en tres toques y mira en qué se va el dinero. Sin cuentas, sin anuncios, sin servidores.",
+  "name": "Holgura",
+  "short_name": "Holgura",
+  "description": "Llega a fin de mes con aire. Apunta tus gastos en un toque, ve venir los recibos y ahorra para lo que importa. Sin cuentas, sin anuncios, sin servidores.",
   "lang": "es",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
   "orientation": "portrait",
-  "background_color": "#f5f5f3",
-  "theme_color": "#ff4f00",
+  "background_color": "#FBF7EE",
+  "theme_color": "#FBF7EE",
   "icons": [
-    {"src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png"},
-    {"src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png"},
-    {"src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "icons/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
   ],
   "shortcuts": [
-    {"name": "Nuevo movimiento", "url": "./#nuevo", "icons": [{"src": "icons/icon-192.png", "sizes": "192x192"}]}
+    {
+      "name": "Apuntar un gasto",
+      "url": "./#nuevo",
+      "icons": [
+        {
+          "src": "icons/icon-192.png",
+          "sizes": "192x192"
+        }
+      ]
+    }
   ]
 }

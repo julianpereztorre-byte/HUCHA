@@ -1,7 +1,7 @@
-// Hucha: funciona sin conexión. La página se pide primero a la red (para recibir mejoras)
+// Holgura: funciona sin conexión. La página se pide primero a la red (para recibir mejoras)
 // y, si no hay conexión, se sirve la copia guardada. El resto se guarda al usarlo.
-const V='hucha-v3';
-const BASE=['./','index.html','manifest.webmanifest','icons/icon-192.png','icons/icon-512.png','icons/apple-touch-icon.png','fonts/Geist-Variable.woff2','privacidad.html'];
+const V='holgura-v1';
+const BASE=['./','index.html','manifest.webmanifest','icons/icon-192.png','icons/icon-512.png','icons/apple-touch-icon.png','fonts/InstrumentSans-Variable.woff2','fonts/BricolageGrotesque-Variable.woff2','icons/favicon.svg','privacidad.html'];
 self.addEventListener('install',e=>{e.waitUntil(caches.open(V).then(c=>c.addAll(BASE)).then(()=>self.skipWaiting()))});
 self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k!==V).map(k=>caches.delete(k)))).then(()=>self.clients.claim()))});
 self.addEventListener('fetch',e=>{const r=e.request;if(r.method!=='GET')return;const u=new URL(r.url);
